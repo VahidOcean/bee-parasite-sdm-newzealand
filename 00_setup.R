@@ -2,7 +2,7 @@
 # 00_setup.R
 # Project: Climate change-driven shifts in habitat suitability of
 #          Varroa destructor and Apis mellifera in New Zealand
-# Author:  [Your Name]
+# Author:  Vahid Sepahvand
 # Date:    2024
 #
 # Purpose: Install required packages and create project directory structure.
